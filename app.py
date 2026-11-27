@@ -419,7 +419,7 @@ with tab2:
                 retriever=st.session_state.retriever,
                 ollama=ollama,
                 top_k=top_k,
-                use_hf=use_hf
+                use_hf=False
             )
 
             with st.spinner(
@@ -638,7 +638,7 @@ with tab3:
             verifier = ClaimVerifier(
                 retriever=None,
                 ollama=ollama,
-                use_hf=use_hf
+                use_hf=False
             )
 
             predictions = []
