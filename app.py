@@ -242,12 +242,7 @@ with st.sidebar:
         4
     )
 
-    use_hf = st.checkbox(
-        "Use pretrained Hugging Face NLI model"
-    )
-
-
-ollama = OllamaClient(
+ ollama = OllamaClient(
     ollama_url,
     model
 )
